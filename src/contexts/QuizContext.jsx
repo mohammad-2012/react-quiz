@@ -78,7 +78,7 @@ function QuizProvider({ children }) {
 
   useEffect(() => {
     // fetch("http://localhost:8000/questions")
-    fetch("/data.json")
+    fetch("/public/data.json")
       .then((res) => res.json())
       .then((data) => dispatch({ type: "dataReceived", payload: data }))
       .catch((err) => {
